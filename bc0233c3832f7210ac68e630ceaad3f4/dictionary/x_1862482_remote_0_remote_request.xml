@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="fdd27f07832f7210ac68e630ceaad30e" extends="task" label="Remote Request" max_length="40" name="x_1862482_remote_0_remote_request" type="collection">
+        <element label="Requested For" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element label="Allowance Used" max_length="40" name="allowance_used" type="currency"/>
+        <element label="Remote Location" max_length="100" name="remote_location" type="string"/>
+        <element choice="1" label="Equipment Type" max_length="40" name="equipment_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Monitor" sequence="1" value="monitor"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="laptop"/>
+                <element inactive_on_update="false" label="Full Kit" sequence="3" value="full_kit"/>
+                <element inactive_on_update="false" label="Desk &amp; Chair" sequence="2" value="desk_chair"/>
+            </choice>
+        </element>
+        <element label="Total Cost" max_length="40" name="total_cost" type="currency"/>
+        <element display="true" label="Traking Number" max_length="50" name="traking_number" type="string"/>
+    </element>
+</database>
