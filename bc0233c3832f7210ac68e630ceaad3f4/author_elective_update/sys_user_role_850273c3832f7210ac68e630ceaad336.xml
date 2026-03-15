@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="DELETE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default user role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id/>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1862482_remote_0.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-15 18:00:04</sys_created_on>
+        <sys_id>850273c3832f7210ac68e630ceaad336</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1862482_remote_0.user</sys_name>
+        <sys_package display_value="Remote Provision" source="x_1862482_remote_0">bc0233c3832f7210ac68e630ceaad3f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remote Provision">bc0233c3832f7210ac68e630ceaad3f4</sys_scope>
+        <sys_update_name>sys_user_role_850273c3832f7210ac68e630ceaad336</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-15 18:00:04</sys_updated_on>
+    </sys_user_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Remote Provision">bc0233c3832f7210ac68e630ceaad3f4</application>
+        <file_path/>
+        <instance_id>90f709493b4ada54a36804e0b5e45a69</instance_id>
+        <instance_name>dev291321</instance_name>
+        <name>sys_user_role_850273c3832f7210ac68e630ceaad336</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>Default user role</description><elevated_privilege>false</elevated_privilege><federated_id/><grantable>true</grantable><includes_roles/><name>x_1862482_remote_0.user</name><scoped_admin>false</scoped_admin><suffix>user</suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-15 18:00:04</sys_created_on><sys_id>850273c3832f7210ac68e630ceaad336</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1862482_remote_0.user</sys_name><sys_package display_value="Remote Provision" source="x_1862482_remote_0">bc0233c3832f7210ac68e630ceaad3f4</sys_package><sys_policy/><sys_scope display_value="Remote Provision">bc0233c3832f7210ac68e630ceaad3f4</sys_scope><sys_update_name>sys_user_role_850273c3832f7210ac68e630ceaad336</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-15 18:00:04</sys_updated_on></sys_user_role></record_update>]]></payload>
+        <payload_hash>1607750698</payload_hash>
+        <record_name>x_1862482_remote_0.user</record_name>
+        <reverted_from/>
+        <source>8d0233c3832f7210ac68e630ceaad3fb</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-15 18:00:04</sys_created_on>
+        <sys_id>c50273c3832f7210ac68e630ceaad33b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cf2a7b94a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-15 18:00:04</sys_updated_on>
+        <type>Role</type>
+        <update_guid>850273c3412f72103b8c3bd804748d3a</update_guid>
+        <update_guid_history>850273c3412f72103b8c3bd804748d3a:1607750698</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1862482_remote_0.user">c496334f832f7210ac68e630ceaad315</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-15 18:19:56</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role">sys_user_role</sys_db_object>
+        <sys_id>04708dca81a54858929e0d69855d6c40</sys_id>
+        <sys_metadata>850273c3832f7210ac68e630ceaad336</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1862482_remote_0.user</sys_name>
+        <sys_package display_value="Remote Provision" source="x_1862482_remote_0">bc0233c3832f7210ac68e630ceaad3f4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Remote Provision">bc0233c3832f7210ac68e630ceaad3f4</sys_scope>
+        <sys_scope_delete display_value="">3664b03946624cd09940bf11f12f6510</sys_scope_delete>
+        <sys_update_name>sys_user_role_850273c3832f7210ac68e630ceaad336</sys_update_name>
+        <sys_update_version display_value="sys_user_role_850273c3832f7210ac68e630ceaad336">c50273c3832f7210ac68e630ceaad33b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-15 18:19:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
